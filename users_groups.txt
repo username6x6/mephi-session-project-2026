@@ -1,0 +1,2 @@
+uid=1001(mephi-admin) gid=1001(mephi-admin) группы=1001(mephi-admin),4444(mephi-devs)
+mephi-devs:x:4444:mephi-admin
